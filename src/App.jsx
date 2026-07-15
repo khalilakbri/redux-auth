@@ -31,7 +31,7 @@ function App() {
         </h1>
 
         <p className="text-gray-500 mt-2">
-          You have successfully logged in.
+          Welcome! You have successfully logged in. 
         </p>
 
         <button
